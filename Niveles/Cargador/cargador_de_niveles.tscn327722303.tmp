@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cuahjm2hla5bq"]
+
+[ext_resource type="Script" uid="uid://dxxv5gterqn2b" path="res://Niveles/Cargador/cargador_de_niveles.gd" id="1_lovi6"]
+[ext_resource type="PackedScene" uid="uid://cc2o7bf38jphy" path="res://Niveles/pruebas/nivel_de_pruebas.tscn" id="2_tjbo0"]
+
+[node name="Cargador de niveles" type="Node2D" unique_id=2140138363]
+script = ExtResource("1_lovi6")
+niveles = Array[PackedScene]([ExtResource("2_tjbo0")])

@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://bekh6d7cok2n5"]
+
+[ext_resource type="Theme" uid="uid://bl7sp3ifxhg7j" path="res://Theme/Boton menu principal.tres" id="1_8jtfp"]
+[ext_resource type="Script" uid="uid://0mjdenbudnij" path="res://Menu inicio/button.gd" id="2_m0omm"]
+[ext_resource type="Script" uid="uid://75s3wpgrs1no" path="res://Menu inicio/Boton_de_nivel.gd" id="2_n67n3"]
+
+[node name="selector_de_niveles" type="Control" unique_id=371873875]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1403516611]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.0
+offset_top = -20.0
+offset_right = 28.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 111
+theme_override_constants/v_separation = 149
+columns = 5
+
+[node name="Button" type="Button" parent="GridContainer" unique_id=189191712]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "1"
+script = ExtResource("2_n67n3")
+
+[node name="Button2" type="Button" parent="GridContainer" unique_id=1443712736]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "2"
+script = ExtResource("2_n67n3")
+numero_nivel = 2
+
+[node name="Button3" type="Button" parent="GridContainer" unique_id=514019983]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "3"
+script = ExtResource("2_n67n3")
+numero_nivel = 3
+
+[node name="Button4" type="Button" parent="GridContainer" unique_id=2083174351]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "4"
+script = ExtResource("2_n67n3")
+numero_nivel = 4
+
+[node name="Button5" type="Button" parent="GridContainer" unique_id=716287074]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "5"
+script = ExtResource("2_n67n3")
+numero_nivel = 5
+
+[node name="Button6" type="Button" parent="GridContainer" unique_id=84861834]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "6"
+script = ExtResource("2_n67n3")
+numero_nivel = 6
+
+[node name="Button7" type="Button" parent="GridContainer" unique_id=817502447]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "7"
+script = ExtResource("2_n67n3")
+numero_nivel = 7
+
+[node name="Button8" type="Button" parent="GridContainer" unique_id=1078169968]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "8"
+script = ExtResource("2_n67n3")
+numero_nivel = 8
+
+[node name="Button9" type="Button" parent="GridContainer" unique_id=1193762182]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "9"
+script = ExtResource("2_n67n3")
+numero_nivel = 9
+
+[node name="Button10" type="Button" parent="GridContainer" unique_id=1708237132]
+custom_minimum_size = Vector2(100, 120)
+custom_maximum_size = Vector2(100, 120)
+layout_mode = 2
+theme = ExtResource("1_8jtfp")
+theme_override_constants/h_separation = 5
+text = "10"
+script = ExtResource("2_n67n3")
+numero_nivel = 10
+
+[node name="Atras" type="Button" parent="." unique_id=303371338]
+layout_mode = 0
+offset_right = 63.76
+offset_bottom = 39.21
+text = "Atras"
+script = ExtResource("2_m0omm")

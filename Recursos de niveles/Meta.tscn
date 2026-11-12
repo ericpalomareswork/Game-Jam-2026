@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://8h66avklrxti"]
+
+[ext_resource type="Script" uid="uid://cl0p6huk3jmdg" path="res://Recursos de niveles/meta.gd" id="1_wnp61"]
+[ext_resource type="Texture2D" uid="uid://pofs0ttraqiq" path="res://Sprites/moneda.png" id="2_wnp61"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_biyew"]
+
+[node name="Meta" type="Node2D" unique_id=828284846]
+script = ExtResource("1_wnp61")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1612572795]
+texture_filter = 1
+position = Vector2(0, -1.9073486e-06)
+scale = Vector2(1.4285713, 1.428571)
+texture = ExtResource("2_wnp61")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=316062528]
+collision_layer = 8
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=375361299]
+shape = SubResource("RectangleShape2D_biyew")

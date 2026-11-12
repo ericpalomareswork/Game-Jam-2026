@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://gad84b1aej2"]
+
+[ext_resource type="PackedScene" uid="uid://uu283yuajmq" path="res://Niveles/Plantilla/Plantilla_de_nivel.tscn" id="1_hxrmq"]
+
+[node name="Nivel 1" type="Node2D" unique_id=1209131966]
+
+[node name="Plantilla de Nivel" parent="." unique_id=615513062 instance=ExtResource("1_hxrmq")]
+position = Vector2(-50, -11)

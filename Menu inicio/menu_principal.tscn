@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://b1pke3mso2lup"]
+
+[ext_resource type="Theme" uid="uid://bl7sp3ifxhg7j" path="res://Theme/Boton menu principal.tres" id="1_uld1y"]
+[ext_resource type="Script" uid="uid://ckoxhax3ix34r" path="res://Menu inicio/boton jugar.gd" id="1_wpl1m"]
+[ext_resource type="Script" uid="uid://c0lj4o5f4qtk" path="res://Menu inicio/cargar.gd" id="2_alqak"]
+[ext_resource type="PackedScene" uid="uid://cuahjm2hla5bq" path="res://Niveles/Cargador/cargador_de_niveles.tscn" id="2_uld1y"]
+[ext_resource type="Script" uid="uid://csykq8ln4q1e1" path="res://Menu inicio/boton salir.gd" id="3_uld1y"]
+
+[node name="Control" type="Control" unique_id=263859366]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=772368636]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -50.5
+offset_right = 30.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1323459895]
+layout_mode = 2
+theme = ExtResource("1_uld1y")
+text = "Jugar
+"
+script = ExtResource("1_wpl1m")
+cargador_de_niveles = ExtResource("2_uld1y")
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=2065304398]
+layout_mode = 2
+theme = ExtResource("1_uld1y")
+text = "Cargar"
+script = ExtResource("2_alqak")
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1015557175]
+layout_mode = 2
+theme = ExtResource("1_uld1y")
+text = "Salir"
+script = ExtResource("3_uld1y")

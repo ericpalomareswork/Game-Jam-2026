@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cfd0v1menu4hf"]
+
+[node name="Boton nivel" type="Button" unique_id=1128319137]
+offset_right = 60.0
+offset_bottom = 60.0
