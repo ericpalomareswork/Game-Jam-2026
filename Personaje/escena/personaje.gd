@@ -30,10 +30,14 @@ func _physics_process(delta):
 	
 	if Input.is_action_just_pressed("Cambiar_direccion") and puede_cambiar_direccion:
 		direccion *= -1
+		var audio = get_node("/root/Cargador de niveles")
+		audio.reproducir_cambio_direccion()
 		_cooldown_direccion()
 
 	if Input.is_action_just_pressed("Cambiar_gravedad") and (is_on_floor() or is_on_ceiling()):
 		gravedad_invertida = !gravedad_invertida
+		var audio = get_node("/root/Cargador de niveles")
+		audio.reproducir_cambio_gravedad()
 		velocity.y = 0
 
 	
@@ -46,7 +50,6 @@ func _physics_process(delta):
 		animacion.flip_v = false
 		
 
-	
 	var sentido = -1 if gravedad_invertida else 1
 	velocity.y += gravedad * sentido * delta
 
@@ -74,6 +77,8 @@ func _physics_process(delta):
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	print("death")
+	var audio = get_node("/root/Cargador de niveles")
+	audio.reproducir_muerte()
 	_muerto = true
 	animacion.stop()
 	animacion.material = material_personaje_rojo
@@ -83,5 +88,5 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 
 func _cooldown_direccion():
 	puede_cambiar_direccion = false
-	await get_tree().create_timer(0.4).timeout
+	await get_tree().create_timer(0.3).timeout
 	puede_cambiar_direccion = true

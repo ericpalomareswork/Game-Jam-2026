@@ -7,4 +7,5 @@ func _ready() -> void:
 	pressed.connect(_cargar)
 
 func _cargar():
-	get_tree().change_scene_to_file(SELECTOR_NIVELES_PATH)
+	if Global.juego_ganado == true:
+		get_tree().change_scene_to_file(SELECTOR_NIVELES_PATH)

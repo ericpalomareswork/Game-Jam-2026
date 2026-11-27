@@ -31,7 +31,7 @@ grow_vertical = 2
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=1323459895]
 layout_mode = 2
 theme = ExtResource("1_uld1y")
-text = "Jugar
+text = "Play
 "
 script = ExtResource("1_wpl1m")
 cargador_de_niveles = ExtResource("2_uld1y")
@@ -39,11 +39,11 @@ cargador_de_niveles = ExtResource("2_uld1y")
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=2065304398]
 layout_mode = 2
 theme = ExtResource("1_uld1y")
-text = "Cargar"
+text = "Free Mode"
 script = ExtResource("2_alqak")
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=1015557175]
 layout_mode = 2
 theme = ExtResource("1_uld1y")
-text = "Salir"
+text = "Exit"
 script = ExtResource("3_uld1y")

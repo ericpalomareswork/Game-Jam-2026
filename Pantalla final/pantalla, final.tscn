@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://jgo87ml51kw4"]
+
+[ext_resource type="Script" uid="uid://coc6260khg84i" path="res://Pantalla final/boton volver menu.gd" id="1_1xcu5"]
+
+[node name="Control" type="Control" unique_id=1180744934]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1943503485]
+layout_mode = 0
+offset_right = 1148.0
+offset_bottom = 647.0
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=2100882994]
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+text = "You win! 
+Thanks for playing.
+
+You have unlocked free mode.
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1254661781]
+layout_mode = 0
+offset_left = 523.0
+offset_top = 539.0
+offset_right = 623.0
+offset_bottom = 570.0
+text = "Return"
+script = ExtResource("1_1xcu5")

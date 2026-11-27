@@ -27,7 +27,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 111
 theme_override_constants/v_separation = 149
-columns = 5
+columns = 4
 
 [node name="Button" type="Button" parent="GridContainer" unique_id=189191712]
 custom_minimum_size = Vector2(100, 120)
@@ -107,26 +107,6 @@ theme_override_constants/h_separation = 5
 text = "8"
 script = ExtResource("2_n67n3")
 numero_nivel = 8
-
-[node name="Button9" type="Button" parent="GridContainer" unique_id=1193762182]
-custom_minimum_size = Vector2(100, 120)
-custom_maximum_size = Vector2(100, 120)
-layout_mode = 2
-theme = ExtResource("1_8jtfp")
-theme_override_constants/h_separation = 5
-text = "9"
-script = ExtResource("2_n67n3")
-numero_nivel = 9
-
-[node name="Button10" type="Button" parent="GridContainer" unique_id=1708237132]
-custom_minimum_size = Vector2(100, 120)
-custom_maximum_size = Vector2(100, 120)
-layout_mode = 2
-theme = ExtResource("1_8jtfp")
-theme_override_constants/h_separation = 5
-text = "10"
-script = ExtResource("2_n67n3")
-numero_nivel = 10
 
 [node name="Atras" type="Button" parent="." unique_id=303371338]
 layout_mode = 0

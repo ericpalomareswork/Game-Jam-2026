@@ -10,5 +10,7 @@ func _ready():
 
 func _on_area_body_entered(body: Node2D):
 	print("q onda")
+	var audio = get_node("/root/Cargador de niveles")
+	audio.reproducir_win()
 	activada = true
 	meta_alcanzada.emit()

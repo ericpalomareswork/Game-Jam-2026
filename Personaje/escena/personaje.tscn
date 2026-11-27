@@ -123,6 +123,7 @@ animations = [{
 size = Vector2(12, 20)
 
 [node name="Personaje" type="CharacterBody2D" unique_id=1933406082 node_paths=PackedStringArray("animacion", "area_2d")]
+process_mode = 1
 collision_layer = 12
 script = ExtResource("1_06eyt")
 animacion = NodePath("AnimatedSprite2D")

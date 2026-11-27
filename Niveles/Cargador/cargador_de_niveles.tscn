@@ -1,13 +1,55 @@
 [gd_scene format=3 uid="uid://cuahjm2hla5bq"]
 
 [ext_resource type="Script" uid="uid://dxxv5gterqn2b" path="res://Niveles/Cargador/cargador_de_niveles.gd" id="1_lovi6"]
-[ext_resource type="PackedScene" uid="uid://uu283yuajmq" path="res://Niveles/Plantilla/Plantilla_de_nivel.tscn" id="2_wvcc1"]
+[ext_resource type="PackedScene" uid="uid://uu283yuajmq" path="res://Niveles/Niveles del juego/Nivel 1.tscn" id="2_wvcc1"]
+[ext_resource type="PackedScene" uid="uid://b2wamkldrndbo" path="res://Niveles/Niveles del juego/nivel_2.tscn" id="3_qhcsa"]
+[ext_resource type="PackedScene" uid="uid://b6dkul0f18bul" path="res://Niveles/Niveles del juego/Nivel 3.tscn" id="4_dor74"]
+[ext_resource type="PackedScene" uid="uid://bcjmk2hvsis2t" path="res://nivel_4.tscn" id="5_hioo8"]
 [ext_resource type="AudioStream" uid="uid://dskra4tmwsuyg" path="res://Audio/Musica/Everhood OST 16 - Vampires Invading Heaven.mp3" id="6_dor74"]
+[ext_resource type="PackedScene" uid="uid://5mn33m8tju8d" path="res://nivel_5.tscn" id="6_e74iy"]
+[ext_resource type="SpriteFrames" uid="uid://bles4n5a6p40b" path="res://Personaje/Sprites/new_sprite_frames.tres" id="6_f3d5u"]
+[ext_resource type="AudioStream" uid="uid://cx2wq6c7n1ms" path="res://Audio/Carpeta de sonido/mixkit-player-jumping-in-a-video-game-2043.wav" id="7_ac2im"]
+[ext_resource type="PackedScene" uid="uid://i2kl120ok74q" path="res://Niveles/Niveles del juego/nivel_6.tscn" id="7_dr27l"]
+[ext_resource type="PackedScene" uid="uid://dklcp22ctdvit" path="res://Niveles/Niveles del juego/nivel_7.tscn" id="8_lp3xx"]
+[ext_resource type="AudioStream" uid="uid://d4l6tt0d8453o" path="res://Audio/Carpeta de sonido/mixkit-game-gun-shot-1662.mp3" id="8_nr0xp"]
+[ext_resource type="PackedScene" uid="uid://bnf2jv4x5smm8" path="res://Niveles/Niveles del juego/nivel_8.tscn" id="9_o5lru"]
+[ext_resource type="AudioStream" uid="uid://0cpx0k0pty4q" path="res://Audio/Carpeta de sonido/mixkit-quick-positive-video-game-notification-interface-265.wav" id="9_qa57n"]
+[ext_resource type="PackedScene" uid="uid://jgo87ml51kw4" path="res://Pantalla final/pantalla, final.tscn" id="10_8mg6a"]
 
-[node name="Cargador de niveles" type="Node2D" unique_id=2140138363]
+[node name="Cargador de niveles" type="Node2D" unique_id=2140138363 node_paths=PackedStringArray("animacion", "cambio_gravedad", "cambio_direccion", "win", "muerte")]
 script = ExtResource("1_lovi6")
-niveles = Array[PackedScene]([ExtResource("2_wvcc1")])
+animacion = NodePath("AnimatedSprite2D")
+niveles = Array[PackedScene]([ExtResource("2_wvcc1"), ExtResource("3_qhcsa"), ExtResource("4_dor74"), ExtResource("5_hioo8"), ExtResource("6_e74iy"), ExtResource("7_dr27l"), ExtResource("8_lp3xx"), ExtResource("9_o5lru")])
+escena_final = ExtResource("10_8mg6a")
+cambio_gravedad = NodePath("CambioGravedad")
+cambio_direccion = NodePath("CambioDireccion")
+win = NodePath("Win")
+muerte = NodePath("Muerte")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=846900318]
+process_mode = 3
 stream = ExtResource("6_dor74")
 autoplay = true
+parameters/looping = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1860717536]
+process_mode = 3
+z_index = 5
+position = Vector2(0, -2)
+sprite_frames = ExtResource("6_f3d5u")
+animation = &"cuenta atras"
+frame = 2
+frame_progress = 1.0
+
+[node name="CambioGravedad" type="AudioStreamPlayer2D" parent="." unique_id=1475845571]
+stream = ExtResource("7_ac2im")
+
+[node name="CambioDireccion" type="AudioStreamPlayer2D" parent="." unique_id=1982939646]
+stream = ExtResource("8_nr0xp")
+
+[node name="Win" type="AudioStreamPlayer2D" parent="." unique_id=1052695783]
+process_mode = 3
+stream = ExtResource("9_qa57n")
+
+[node name="Muerte" type="AudioStreamPlayer2D" parent="." unique_id=1705705848]
+stream = ExtResource("8_nr0xp")

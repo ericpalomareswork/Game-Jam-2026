@@ -1,65 +1,30 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://bles4n5a6p40b"]
 
-[ext_resource type="Texture2D" uid="uid://cxagkj63yh751" path="res://Sprites/mago_spritesheet.png" id="1_b40qx"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fsm7r"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(48, 0, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_how8e"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(0, 0, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0773v"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(16, 0, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yhvmc"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(32, 0, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_p80k2"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(64, 0, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xhnk0"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(0, 20, 16, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7iuhc"]
-atlas = ExtResource("1_b40qx")
-region = Rect2(16, 20, 16, 20)
+[ext_resource type="Texture2D" uid="uid://chwv0i47chmmt" path="res://Sprites/Live_hd_38.png" id="1_how8e"]
+[ext_resource type="Texture2D" uid="uid://e000xlswcy7s" path="res://Sprites/Live_hd_39.png" id="2_0773v"]
+[ext_resource type="Texture2D" uid="uid://b2ybdt7ckke6g" path="res://Sprites/Live_hd_40.png" id="3_yhvmc"]
 
 [resource]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_fsm7r")
+"texture": ExtResource("1_how8e")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_how8e")
+"texture": ExtResource("2_0773v")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0773v")
+"texture": ExtResource("3_yhvmc")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_yhvmc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_p80k2")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xhnk0")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7iuhc")
+"texture": null
 }],
-"loop": 1,
-"name": &"default",
-"speed": 20.0
+"loop": 0,
+"name": &"cuenta atras",
+"speed": 2.0
 }, {
 "frames": [],
 "loop": 1,
-"name": &"new_animation",
+"name": &"vacio",
 "speed": 5.0
 }]
