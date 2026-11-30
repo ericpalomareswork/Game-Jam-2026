@@ -16,8 +16,10 @@
 [ext_resource type="AudioStream" uid="uid://d2bt8k1jvnmgp" path="res://Audio/Carpeta de sonido/mixkit-video-game-spin-jump-2648.wav" id="13_hioo8"]
 [ext_resource type="AudioStream" uid="uid://crism1lgx3gk0" path="res://Audio/Carpeta de sonido/mixkit-game-success-alert-2039.wav" id="15_e74iy"]
 [ext_resource type="AudioStream" uid="uid://csj6ymgyomugq" path="res://Audio/Carpeta de sonido/mixkit-arcade-retro-game-over-213.wav" id="16_dr27l"]
+[ext_resource type="Script" uid="uid://0mjdenbudnij" path="res://Menu inicio/button.gd" id="17_e74iy"]
 
 [node name="Cargador de niveles" type="Node2D" unique_id=2140138363 node_paths=PackedStringArray("animacion", "cambio_gravedad", "cambio_direccion", "win", "muerte")]
+z_index = 10
 script = ExtResource("1_lovi6")
 animacion = NodePath("AnimatedSprite2D")
 niveles = Array[PackedScene]([ExtResource("2_wvcc1"), ExtResource("3_qhcsa"), ExtResource("4_dor74"), ExtResource("5_hioo8"), ExtResource("6_e74iy"), ExtResource("7_dr27l"), ExtResource("8_lp3xx"), ExtResource("9_o5lru")])
@@ -27,10 +29,20 @@ cambio_direccion = NodePath("CambioDireccion")
 win = NodePath("Win")
 muerte = NodePath("Muerte")
 
+[node name="Atras" type="Button" parent="." unique_id=1255923644]
+z_index = 4
+offset_left = -474.0
+offset_top = -267.0
+offset_right = -410.24
+offset_bottom = -213.0
+text = "Atras"
+vertical_icon_alignment = 0
+script = ExtResource("17_e74iy")
+
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=846900318]
 process_mode = 3
 stream = ExtResource("6_dor74")
-volume_db = -10.47
+volume_db = -11.305
 autoplay = true
 parameters/looping = true
 
@@ -54,4 +66,5 @@ process_mode = 3
 stream = ExtResource("15_e74iy")
 
 [node name="Muerte" type="AudioStreamPlayer2D" parent="." unique_id=1705705848]
+process_mode = 3
 stream = ExtResource("16_dr27l")

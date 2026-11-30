@@ -18,6 +18,7 @@ tile_set = ExtResource("1_7cvk6")
 
 [node name="Decoracion" type="TileMapLayer" parent="." unique_id=957493992]
 z_index = 1
+tile_map_data = PackedByteArray("AAD4////AwAaABAAAAD4/wAAAwAaABEAAAD5////AwAbABAAAAD5/wAAAwAbABEAAADt/w0AAwAaABAAAADt/w4AAwAaABEAAADu/w0AAwAbABAAAADu/w4AAwAbABEAAAAOAAcAAwAaABAAAAAOAAgAAwAaABEAAAAPAAcAAwAbABAAAAAPAAgAAwAbABEAAAA=")
 tile_set = ExtResource("1_7cvk6")
 
 [node name="Camera2D2" parent="." unique_id=2042546954 instance=ExtResource("2_a817w")]
