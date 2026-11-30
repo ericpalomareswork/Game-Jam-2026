@@ -24,7 +24,7 @@ tile_set = ExtResource("1_lgpry")
 [node name="Camera2D2" parent="." unique_id=2042546954 instance=ExtResource("2_r3ujc")]
 
 [node name="Personaje" parent="." unique_id=1933406082 instance=ExtResource("3_hnomi")]
-position = Vector2(-419, -166)
+position = Vector2(-282, 36)
 
 [node name="Node2D" parent="." unique_id=828284846 instance=ExtResource("4_r3ujc")]
 position = Vector2(384, 194)
