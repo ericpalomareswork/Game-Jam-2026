@@ -28,3 +28,19 @@ position = Vector2(-70, 0)
 
 [node name="Node2D" parent="." unique_id=828284846 instance=ExtResource("4_5huyy")]
 position = Vector2(-437, 5)
+
+[node name="Label" type="Label" parent="." unique_id=266284969]
+offset_left = -366.0
+offset_top = -228.0
+offset_right = 365.0
+offset_bottom = -180.0
+text = "Press R Shift to change gravity "
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=574523551]
+offset_left = -363.0
+offset_top = 112.0
+offset_right = 368.0
+offset_bottom = 160.0
+text = "Press L Shift to change Direction"
+horizontal_alignment = 1
